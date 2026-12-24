@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120b18">
+  <meta name="description" content="Una sorpresa especial de Navidad.">
+  <title>Una sorpresa para ti ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+  <main class="page">
+    <nav class="topbar">
+      <span class="brand"><span class="brand-mark">♡</span> PARA TI</span>
+      <span class="top-note">NAVIDAD · UNA SORPRESA ESPECIAL</span>
+    </nav>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow"><span class="spark">✦</span> TENGO ALGO QUE CONTARTE <span class="spark">✦</span></div>
+      <h1>Este regalo<br>es <em>una experiencia.</em></h1>
+      <p class="lead">No quería darte algo que simplemente pudieras guardar.<br>Quería regalarte un recuerdo que podamos vivir juntos.</p>
+      <div class="gift-wrap" id="giftWrap">
+        <div class="gift-shadow"></div>
+        <div class="gift-box">
+          <div class="gift-lid"><span></span></div>
+          <div class="gift-body"><i class="ribbon-v"></i><i class="ribbon-h"></i></div>
+          <div class="bow"><i></i><b></b><i></i></div>
+        </div>
+      </div>
+      <button class="primary-btn" id="revealBtn">Abrir mi regalo <span>↗</span></button>
+      <p class="tiny-hint">Toca el botón… preparé esto con mucho amor.</p>
+    </section>
+
+    <section class="reveal hidden" id="reveal" aria-live="polite">
+      <div class="reveal-kicker">REDOBLE DE TAMBORES…</div>
+      <div class="starburst">✦</div>
+      <p class="small-overline">PREPÁRATE PARA CANTAR, BAILAR Y GRITAR</p>
+      <h2>¡NOS VAMOS<br>A VER A <em>KENIA OS!</em></h2>
+      <p class="reveal-copy">Sí, amor. Te compré boletos. ♡<br>Quiero vivir esta noche contigo y verte disfrutar cada canción.</p>
+
+      <div class="ticket">
+        <div class="ticket-top">
+          <span class="ticket-label">ADMIT ONE · UNA NOCHE ESPECIAL</span>
+          <span class="ticket-heart">♥</span>
+        </div>
+        <div class="ticket-artist">KENIA<br><i>OS</i></div>
+        <div class="ticket-rule"></div>
+        <div class="ticket-details">
+          <div><small>FECHA</small><strong id="eventDate">Por confirmar</strong></div>
+          <div><small>CIUDAD / RECINTO</small><strong id="eventPlace">Por confirmar</strong></div>
+        </div>
+        <div class="ticket-bottom">
+          <span>UN PLAN CONTIGO ♡</span>
+          <span class="ticket-code">KOS · 2026</span>
+        </div>
+      </div>
+
+      <div class="love-note">
+        <span class="note-label">UNA NOTITA PARA TI</span>
+        <p>Porque mereces momentos bonitos, canciones a todo volumen y recuerdos que nos hagan sonreír después. Estoy muy feliz de compartir esto contigo.</p>
+        <p class="signature">Con todo mi amor, <span>♡</span></p>
+      </div>
+      <a class="ticket-link hidden" id="ticketLink" href="#" target="_blank" rel="noopener">Ver mis boletos originales ↗</a>
+      <button class="again-btn" id="againBtn">Volver a ver la sorpresa ↻</button>
+    </section>
+    <footer>HECHO CON AMOR · PARA MI PERSONA FAVORITA <span>♡</span></footer>
+  </main>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
