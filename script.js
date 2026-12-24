@@ -5,8 +5,8 @@
   - ticketUrl: enlace privado/oficial para abrir los boletos. Déjalo vacío si no quieres mostrar botón.
 */
 const CONFIG = {
-  eventDate: "AGREGA AQUÍ LA FECHA",
-  eventPlace: "AGREGA AQUÍ EL RECINTO Y LA CIUDAD",
+  eventDate: "28/05/2026",
+  eventPlace: "Foro GNP Seguros, CMDX",
   ticketUrl: ""
 };
 
